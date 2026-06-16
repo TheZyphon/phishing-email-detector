@@ -1,0 +1,52 @@
+{
+  "meta": {
+    "tool": "Phishing Email Detector",
+    "author": "TheZyphon",
+    "version": "2.0",
+    "timestamp": "2026-06-14T14:40:01Z"
+  },
+  "email": {
+    "from": "security-alert@paypa1-secure.com",
+    "reply_to": "collect@evil-harvest.xyz",
+    "subject": "URGENT: Your PayPal account has been suspended",
+    "links_found": [
+      "http://198.51.100.42/paypal-verify/login"
+    ]
+  },
+  "verdict": {
+    "result": "PHISHING",
+    "confidence": "High",
+    "score": 120
+  },
+  "threat_dna": "Credential phishing via spoofed sender domain (paypa1-secure.com) with Reply-To hijacking + IP-based payload delivery leveraging fear/urgency manipulation.",
+  "flags": {
+    "urgency_language": true,
+    "credential_harvesting": true,
+    "domain_spoofing": true,
+    "reply_to_mismatch": true,
+    "suspicious_links": true,
+    "html_only": false
+  },
+  "findings": [
+    {
+      "severity": "RED",
+      "detail": "Urgency language detected: urgent, immediately, act now, within 24 hours"
+    },
+    {
+      "severity": "RED",
+      "detail": "Credential harvesting phrases found: social security, credit card, card number"
+    },
+    {
+      "severity": "RED",
+      "detail": "Sender domain looks spoofed: paypa1-secure.com"
+    },
+    {
+      "severity": "RED",
+      "detail": "Reply-To mismatch: sender=paypa1-secure.com, reply-to=evil-harvest.xyz"
+    },
+    {
+      "severity": "RED",
+      "detail": "Suspicious links found: http://198.51.100.42/paypal-verify/login (IP address URL)"
+    }
+  ]
+}

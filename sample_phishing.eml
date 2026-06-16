@@ -1,0 +1,25 @@
+From: security-alert@paypa1-secure.com
+Reply-To: collect@evil-harvest.xyz
+To: victim@gmail.com
+Subject: URGENT: Your PayPal account has been suspended
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+
+Dear Valued Customer,
+
+We have detected suspicious login activity on your PayPal account.
+Your account has been temporarily suspended and will be permanently locked
+within 24 hours unless you verify your identity immediately.
+
+Click here to reactivate your account: http://198.51.100.42/paypal-verify/login
+
+You will need to confirm the following details:
+- Username and password
+- Credit card number and CVV
+- Date of birth and Social Security Number
+
+Failure to act now will result in permanent account termination.
+
+This is your final notice.
+
+PayPal Security Team
